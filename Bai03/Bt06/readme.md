@@ -16,7 +16,7 @@
 
 ### Link ứng dụng Expo
 
-[Dán link Expo Snack OfflineNoteApp tại đây]
+[https://snack.expo.dev/@lamminhkhang/offlinenoteapp]
 
 ## 2. Các chức năng chính
 
